@@ -1,0 +1,33 @@
+.alldata{
+    border: 2px solid lightblue;
+    padding: 15px;
+    text-align: justify;
+    background-color: azure;
+    border-radius: 30px;
+}
+#imag{
+    border-radius: 30px;
+   text-align: center;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+.divisiondata{
+    
+    text-align: center;
+    color: #02680f;
+    text-decoration: underline;
+    background-color: beige;
+    
+}
+.allmdlelink{
+    text-align: center;
+    text-decoration: solid;
+    color: #02680f;
+  
+}
+.subdivision{
+    color: #02680f;
+    text-align: center;
+
+}
